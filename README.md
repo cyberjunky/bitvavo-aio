@@ -72,3 +72,13 @@ pdm run pytest
 ### Support and Contact
 
 If you like this library and you want to support further development or have a bug to report, please open a GitHub Issue.
+
+### Community
+
+Questions, ideas or just want to chat? Join The Junkyard on Discord:
+
+<a href="https://discord.gg/hUBQxRhJCU">
+  <img src="https://raw.githubusercontent.com/cyberjunky/cyberjunky/main/assets/junkyard-discord.svg"
+       alt="Join The Junkyard on Discord" width="600">
+</a>
+
