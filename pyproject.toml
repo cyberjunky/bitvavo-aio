@@ -3,7 +3,7 @@ name = "bitvavo-aio"
 version = "1.1.0"
 description = "Bitvavo asynchronous Python client"
 authors = [
-    {name = "Ron Klinkien", email = "ron@cyberjunky.nl"},
+    {name = "cyberjunky", email = "ron@cyberjunky.nl"},
 ]
 dependencies = [
     "aiohttp>=3.9,<4",
